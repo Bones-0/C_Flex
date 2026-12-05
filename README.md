@@ -26,6 +26,6 @@ gcc lex.yy.c parser.tab.c -o calc
 ## Made by:
 1. Hassan Saeed Hersi
 2. Abdulaziz Al Somali
-3. Empty
+3. Youssif Abudeeb
 4. Empty
 5. Empty
