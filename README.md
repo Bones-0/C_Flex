@@ -21,3 +21,11 @@ Generate the C scanner and parser files, then compile:
 bison -d parser.y
 flex lexer.l
 gcc lex.yy.c parser.tab.c -o calc
+```
+
+## Made by:
+1. Hassan Saeed Hersi
+2. Empty
+3. Empty
+4. Empty
+5. Empty
